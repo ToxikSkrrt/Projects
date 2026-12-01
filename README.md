@@ -24,6 +24,10 @@ Small puzzle game in C based on the real Takuzu game.
 
 Terminal turn-based RPG in C (paused).
 
+## [Software Development Project](https://github.com/ToxikSkrrt/Software-Development-Project)
+
+Website on *localhost* with features like uploading/downloading images, apply filters to them, upvotes/downvotes. There is also a similarity search integrated.
+
 ## [Compilation Project](https://github.com/ToxikSkrrt/Compilation-Project)
 
 Full custom language interpreter that contains a lexer, a parser, variables renaming and some other important files. Made in Ocaml.
@@ -31,10 +35,6 @@ Full custom language interpreter that contains a lexer, a parser, variables rena
 ## [Shell Project](https://github.com/ToxikSkrrt/Shell-project)
 
 Shell simulation project in C.
-
-## [Software Development Project](https://github.com/ToxikSkrrt/Software-Development-Project)
-
-Website on *localhost* with features like uploading/downloading images, apply filters to them, upvotes/downvotes. There is also a similarity search integrated.
 
 ## [VideoTracker](https://github.com/ToxikSkrrt/VideoTracker)
 
