@@ -4,6 +4,10 @@
 
 2D Rogue-like game demo in Python.
 
+## [Tiny Arena](https://github.com/ToxikSkrrt/Tiny-Arena)
+
+2D simulation game on Godot based on a trend on Twitter (X). _Currently in development_.
+
 ## [Shell Project](https://github.com/ToxikSkrrt/Shell-project)
 
 Shell simulation project in C.
