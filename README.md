@@ -8,6 +8,10 @@
 
 2D simulation game on Godot based on a trend on Twitter (X). _Currently in development_.
 
+## [Amazons C](https://github.com/ToxikSkrrt/Amazons-C)
+
+Implementation in C of the tabletop game "Game of the Amazons" with CLI/GUI support, Player vs. IA and Player vs. Player.
+
 ## [Shell Project](https://github.com/ToxikSkrrt/Shell-project)
 
 Shell simulation project in C.
