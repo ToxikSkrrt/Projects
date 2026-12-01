@@ -30,4 +30,4 @@ Terminal turn-based RPG in C (paused).
 
 ## [Compilation Project](https://github.com/ToxikSkrrt/Compilation-Project)
 
-Full custom language interpreter that contains a lexer, a parser, a variable renamer and some other important files. Made in Ocaml.
+Full custom language interpreter that contains a lexer, a parser, variables renaming and some other important files. Made in Ocaml.
