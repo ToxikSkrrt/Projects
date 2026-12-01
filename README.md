@@ -2,7 +2,7 @@
 
 ## Isometric RPG game
 
-Here is my biggest project currently in development. It's a classless game featuring distinct gameplay styles determined by your equipped weapons. For instance, wielding a single weapon plays differently than dual-wielding a matching pair, or combining two entirely different weapon types. More details will follow as development progresses.
+Here is my biggest project currently in development on Godot. It's a classless game featuring distinct gameplay styles determined by your equipped weapons. For instance, wielding a single weapon plays differently than dual-wielding a matching pair, or combining two entirely different weapon types. More details will follow as development progresses.
 
 ## [Tiny Arena](https://github.com/ToxikSkrrt/Tiny-Arena)
 
