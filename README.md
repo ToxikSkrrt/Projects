@@ -1,9 +1,5 @@
 # Projects
 
-## [Project : Papashan's Rising](https://github.com/ToxikSkrrt/Project-Papashans-Rising)
-
-2D Rogue-like game demo in Python.
-
 ## [Tiny Arena](https://github.com/ToxikSkrrt/Tiny-Arena)
 
 2D simulation game on Godot based on a trend on Twitter (X). _Currently in development_.
@@ -11,6 +7,22 @@
 ## [Amazons C](https://github.com/ToxikSkrrt/Amazons-C)
 
 Implementation in C of the tabletop game "Game of the Amazons" with CLI/GUI support, Player vs. IA and Player vs. Player.
+
+## [Takuzu](https://github.com/ToxikSkrrt/Takuzu)
+
+Small puzzle game in C based on the real Takuzu game.
+
+## [Project : Papashan's Rising](https://github.com/ToxikSkrrt/Project-Papashans-Rising)
+
+2D Rogue-like game demo in Python.
+
+## [TCG : Terminal C Game](https://github.com/ToxikSkrrt/Terminal-C-Game)
+
+Terminal turn-based RPG in C (paused).
+
+## [Compilation Project](https://github.com/ToxikSkrrt/Compilation-Project)
+
+Full custom language interpreter that contains a lexer, a parser, variables renaming and some other important files. Made in Ocaml.
 
 ## [Shell Project](https://github.com/ToxikSkrrt/Shell-project)
 
@@ -23,15 +35,3 @@ Website on *localhost* with features like uploading/downloading images, apply fi
 ## [VideoTracker](https://github.com/ToxikSkrrt/VideoTracker)
 
 Movement tracking application in Python. Inspired by popular tools used in physics studies.
-
-## [Takuzu](https://github.com/ToxikSkrrt/Takuzu)
-
-Small puzzle game in C based on the real Takuzu game.
-
-## [TCG : Terminal C Game](https://github.com/ToxikSkrrt/Terminal-C-Game)
-
-Terminal turn-based RPG in C (paused).
-
-## [Compilation Project](https://github.com/ToxikSkrrt/Compilation-Project)
-
-Full custom language interpreter that contains a lexer, a parser, variables renaming and some other important files. Made in Ocaml.
